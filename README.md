@@ -147,16 +147,6 @@ Optional email-header (SPF/DKIM/DMARC) parsing, safe read-only URL domain inspec
 
 ---
 
-## 75-Second Demo Script
-
-- **0:00–0:10 (Hook)**: "Students get dozens of cold recruiter messages every semester. Some are real—others ask for 'refundable laptop deposits' on Telegram. This is **InboxShield AI**: pause, analyze, respond with confidence."
-- **0:10–0:22 (Landing & Privacy)**: Show the hero, note the privacy guarantee (messages are sent server-side to Gemini with `store: false`, never stored in a database, and API keys stay strictly on the server).
-- **0:22–0:40 (Live Suspicious Example)**: Click **"Try an Example"** to load the urgent upfront-fee offer into the analyzer. Emphasize that no result is hardcoded. Click **Analyze Message**.
-- **0:40–0:56 (Walk Through Results)**: Highlight the assessment label + icon, heuristic risk score caveat, **verbatim quoted warning signs** (upfront payment, Telegram shift, deadline pressure), **Cannot be verified from text alone**, practical next steps, and click **Copy reply**.
-- **0:56–1:08 (Nuance with Ambiguous Example)**: Quickly load the **Sparse, ambiguous outreach** example and run it (or contrast it) to show how InboxShield AI communicates uncertainty instead of guessing.
-- **1:08–1:15 (Close)**: Scroll briefly past **Limitations**. "Built with React, TypeScript, Express, and Gemini's Interactions API with strict JSON Schema validation and prompt-injection boundaries."
-
----
 
 ## Pre-Submission Checklist
 
